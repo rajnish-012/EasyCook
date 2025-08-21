@@ -2,7 +2,13 @@
 
 A responsive recipe website built with HTML, CSS, and JavaScript that lets you explore delicious dishes from Indian and Chinese cuisines.
 
-🔗 Live Demo: Delicious Recipes
+---
+
+## 🌐 Live Demo
+
+👉 [Try it here](https://easy-cook-lyart.vercel.app/)
+
+---
 
 ✨ Features
 
